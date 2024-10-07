@@ -1,3 +1,1 @@
-![ultrasound](https://images.app.goo.gl/imh5NkQe8CTDL4ed7)
-
-![2](https://images.app.goo.gl/Fq5GpGhwNcwujt437)
+![Is the Ramzi Theory Accurate](https://github.com/user-attachments/assets/a15665dc-33a9-428b-b8d1-d862c488a1fe)

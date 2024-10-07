@@ -5,6 +5,6 @@
 * VSCode
 * Copilot
 * Brain
-> Allen Mouse
-> Rate Atlas
+> * > Allen Mouse
+> * > Rate Atlas
 
